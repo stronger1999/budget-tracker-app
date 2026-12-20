@@ -1,46 +1,74 @@
-<<<<<<< HEAD
-# Budget Tracker App Pro
+# Budget Tracker App
 
-Modern React + TypeScript web application for personal finance management.
+We developed this application as a team project to help users keep track of their income and daily expenses.
 
-## Run
+The project was also an opportunity for us to improve our understanding of React, TypeScript and state management with Redux Toolkit.
+
+## Team Members
+
+- Mhad Saghir Belakehal – Team Leader
+- Soufyane Lachachi – Team Member
+
+## Features
+
+- User registration and login
+- Add, edit and delete transactions
+- Income and expense tracking
+- Currency conversion
+- Light and dark mode
+- English, French and Arabic language support
+- Responsive design
+
+## Technologies Used
+
+- React
+- TypeScript
+- Redux Toolkit
+- React Router
+- Tailwind CSS
+- Vite
+- Vitest
+- Axios
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/stronger1999/budget-tracker-app.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd budget-tracker-app
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Demo login
-- Email: `demo@budget.app`
-- Password: `password123`
+## Running Tests
 
-You can also create a new account from `/register`. Data is saved in browser LocalStorage.
+```bash
+npm test
+```
 
-## Features
-- Register and login
-- Protected routes
-- CRUD transactions
-- Redux Toolkit state management
-- Tailwind responsive UI
-- Currency converter with external API and fallback
-- i18n EN/FR/AR
-- Light/Dark theme
-- Component and reducer tests
-=======
-# budget-tracker-app
+## Data Storage
 
-A personal finance management web application built with React + TypeScript.
+The application currently stores user data and transactions in the browser's localStorage.
 
-## 👥 Team
-- MHAD SAGHIR BELAKEHAL — Team Leader
-- SOUFYANE LACHACHI — Member
+## Future Improvements
 
-## 🛠️ Tech Stack
-- React 18 + TypeScript
-- Redux Toolkit
-- React Router v6
-- Tailwind CSS
-- ExchangeRate-API
-
-## 📋 Task Board
-[Trello Board](https://trello.com/b/[link])
->>>>>>> f99cc12a210387968240150d8daae1669e8fd2b2
+- Add a backend and database
+- Improve authentication
+- Export transactions to CSV
+- Add monthly financial reports
